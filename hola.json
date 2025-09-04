@@ -1,0 +1,25 @@
+{
+  imagen {
+    titulo Render 3D minimalista,
+    tipo renderizado_3d,
+    escena {
+      fondo {
+        color_principal verde_menta,
+        degradado [verde_menta, amarillo_pastel]
+      },
+      objeto_principal {
+        objeto coche,
+        estilo minimalista,
+        colores {
+          principal verde_menta,
+          secundario amarillo_pastel,
+          detalles blanco_con_borde_rojo,
+          ventanaspantalla negro_opaco
+        },
+        detalles {
+          descripcion Objeto 3D con forma simple y estilo moderno
+        }
+      }
+    }
+  }
+}
